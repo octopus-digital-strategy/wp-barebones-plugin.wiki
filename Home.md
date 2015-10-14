@@ -6,4 +6,5 @@ This project is a set of elemental tasks needed to build a WordPress. With Compo
 
 ##Contents
 
-- [FAQs]()
+- [Getting Started Guide](https://github.com/octopus-digital-strategy/barebones-wp-plugin/wiki/Getting-Started-Guide)
+- [FAQs](https://github.com/octopus-digital-strategy/barebones-wp-plugin/wiki/FAQ's)
