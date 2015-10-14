@@ -1,4 +1,4 @@
-#Getting Started with Bare Bones WP Plugin
+##Getting Started with Bare Bones WP Plugin
 
 The following steps will get you started in less than 5 minutes. 
 
