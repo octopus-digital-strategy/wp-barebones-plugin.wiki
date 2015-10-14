@@ -1,5 +1,3 @@
-##Getting Started with Bare Bones WP Plugin
-
 The following steps will get you started in less than 5 minutes. 
 
 1. Download the files to your local plugin directory
