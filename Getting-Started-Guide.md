@@ -26,7 +26,7 @@ mv ./barebones-wp-plugin ./your-plugin-name
 
 ```
 
-###Downlad 
+###Download 
 
 * Go to [Bare Bones WordPress Plugin Github Project](https://github.com/octopus-digital-strategy/barebones-wp-plugin)
 * Click on download zip
@@ -64,21 +64,23 @@ Finally open the **init.php** file on the root of your plugin folder. Change the
 
 ***REMEBER TO USE VALID NAMESPACES***
 
-###Step 5. Dump Autoload
+###Step 5. Composer Install and Dump Autoload
 
-You are almost ready to get coding. The only thing you have to do is to dump the autoload. 
+You are almost ready to get coding. The only thing you have to do is run composer install and composer dump-autoload. 
 
 ```bash
 
 cd path/to/your/plugin/root
 
-composer dump-autoload -o
+composer install; composer dump-autoload -o
 
 ```
 
-This command will generate the class map for autoloading of the SetupPlugin class used on the init file. And all other classes with the proper [PSR-4](http://www.php-fig.org/psr/psr-4/) within your **src/** directory
+The composer install command created the vendor directory, also some of the autoload files you will be using. 
 
-Remember to run this command every time you add a class.
+The composer dump-autoload -o command generates the class map for autoloading of the SetupPlugin class used on the init file. And all other classes with the proper [PSR-4](http://www.php-fig.org/psr/psr-4/) within your **src/** directory
+
+Remember to run this last command every time you add a class.
 
 ###Step 6. Scripts and Styles
 
